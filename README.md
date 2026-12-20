@@ -1,2 +1,2 @@
 # site-vitae-sanus
-Site vitar sanus
+Site vitae sanus
